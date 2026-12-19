@@ -1,0 +1,151 @@
+filename,verdict,visible_defect,defect_type_guess,confidence,reason,needs_human_review,in_split,already_quarantined
+line_2018-10-10 09_37_25.363732.jpg,unsure,unclear,unknown,0.3,Faint banding only; no unambiguous straight line at full res or CLAHE/LN views.,yes,yes,no
+line_2018-10-10 09_38_32.561990.jpg,quarantine,no,none,0.55,No straight line found; only horizontal weave banding and noise.,yes,yes,no
+line_2018-10-10 09_40_28.709467.jpg,unsure,unclear,unknown,0.3,Banding present but no unambiguous straight line; low contrast.,yes,yes,no
+line_2018-10-10 09_41_10.085189.jpg,quarantine,no,none,0.6,No continuous straight line; uniform weave texture only.,yes,yes,no
+line_2018-10-10 09_41_49.738887.jpg,keep,yes,lines,0.88,Straight light horizontal line across the middle of the swatch.,no,yes,no
+line_2018-10-10 09_48_34.534930.jpg,keep,yes,lines,0.86,Straight light horizontal line across the swatch (upper half).,no,yes,no
+line_2018-10-10 09_49_24.116093.jpg,keep,yes,lines,0.86,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 09_50_46.848394.jpg,keep,yes,lines,0.84,Light horizontal line across the swatch (upper half).,no,yes,no
+line_2018-10-10 09_56_25.278576.jpg,keep,yes,lines,0.82,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 09_58_58.620719.jpg,keep,yes,lines,0.78,Dark horizontal line across the swatch.,yes,yes,no
+line_2018-10-10 10_01_12.675905.jpg,unsure,unclear,unknown,0.3,Faint banding/smear only; cannot confirm a straight line.,yes,yes,no
+line_2018-10-10 10_02_22.188528.jpg,keep,yes,lines,0.84,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 10_03_31.075352.jpg,keep,yes,lines,0.9,Strong straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 10_05_44.703532.jpg,keep,yes,lines,0.86,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 10_11_20.790603.jpg,keep,yes,lines,0.88,Straight light horizontal line across the middle of the swatch.,no,yes,no
+line_2018-10-10 10_19_23.278896.jpg,quarantine,no,none,0.6,No straight line; only faint moire/weave pattern.,yes,yes,no
+line_2018-10-10 10_19_55.857697.jpg,unsure,unclear,unknown,0.3,Only subtle texture/shading; no unambiguous straight line.,yes,yes,no
+line_2018-10-10 10_20_32.742444.jpg,keep,yes,lines,0.84,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 10_21_09.306287.jpg,keep,yes,lines,0.55,Fold-crease lines (horizontal and diagonal) across the swatch; crease-like straight lines count.,yes,yes,no
+line_2018-10-10 10_21_43.370208.jpg,keep,yes,lines,0.55,Faint straight horizontal line across the swatch (low contrast).,yes,yes,no
+line_2018-10-10 10_22_19.095776.jpg,keep,yes,lines,0.88,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 10_22_55.514025.jpg,keep,yes,lines,0.88,Straight light horizontal line across the swatch.,no,yes,no
+line_2018-10-10 10_24_17.404889.jpg,keep,yes,lines,0.86,Straight light vertical line near the left side of the swatch.,no,yes,no
+line_2018-10-10 10_24_49.817575.jpg,quarantine,no,none,0.6,No straight line; uniform weave texture only.,yes,yes,no
+line_2018-10-10 10_25_49.630467.jpg,quarantine,no,none,0.6,No straight line; uniform weave texture only.,yes,yes,no
+line_2018-10-10 10_28_02.010387.jpg,keep,yes,lines,0.82,Bright vertical and horizontal lines crossing at upper centre.,no,yes,no
+line_2018-10-10 10_28_42.608859.jpg,keep,yes,lines,0.7,"Faint vertical light line down centre, plus a bright spot.",yes,yes,no
+line_2018-10-10 10_29_15.844999(1).jpg,keep,yes,lines,0.84,Straight light vertical line at right side of swatch.,no,no,no
+line_2018-10-10 10_29_15.844999.jpg,keep,yes,lines,0.84,Straight light vertical line at right side of swatch (duplicate copy).,no,yes,no
+line_2018-10-10 10_29_47.995625(1).jpg,keep,yes,lines,0.74,Faint vertical light line down the centre.,yes,no,no
+line_2018-10-10 10_29_47.995625.jpg,keep,yes,lines,0.74,Faint vertical light line down the centre (duplicate copy).,yes,yes,no
+line_2018-10-10 10_30_25.985902(1).jpg,keep,yes,lines,0.85,Vertical and horizontal light lines crossing (bright cross).,no,no,no
+line_2018-10-10 10_30_25.985902.jpg,keep,yes,lines,0.85,Vertical and horizontal light lines crossing (bright cross; duplicate copy).,no,yes,no
+line_2018-10-10 10_31_31.252520(1).jpg,keep,yes,lines,0.8,Diagonal straight crease line across the swatch.,no,no,no
+line_2018-10-10 10_31_31.252520.jpg,keep,yes,lines,0.8,Diagonal straight crease line across the swatch (duplicate copy).,no,yes,no
+line_2018-10-10 10_32_03.800497(1).jpg,keep,yes,lines,0.82,Straight diagonal light line across the upper swatch.,no,no,no
+line_2018-10-10 10_32_03.800497.jpg,keep,yes,lines,0.82,Straight diagonal light line across the upper swatch (duplicate copy).,no,yes,no
+line_2018-10-10 10_32_34.752393(1).jpg,keep,yes,lines,0.85,Vertical and horizontal light lines crossing.,no,no,no
+line_2018-10-10 10_32_34.752393.jpg,keep,yes,lines,0.85,Vertical and horizontal light lines crossing (duplicate copy).,no,yes,no
+line_2018-10-10 10_33_11.583120(1).jpg,keep,yes,lines,0.82,Straight light vertical line in centre (from bottom up).,no,no,no
+line_2018-10-10 10_33_11.583120.jpg,keep,yes,lines,0.82,Straight light vertical line in centre (duplicate copy).,no,yes,no
+line_2018-10-10 10_33_56.678673(1).jpg,keep,yes,lines,0.75,Cluster of faint vertical light lines down the centre.,yes,no,no
+line_2018-10-10 10_33_56.678673.jpg,keep,yes,lines,0.75,Cluster of faint vertical light lines down the centre (duplicate copy).,yes,yes,no
+line_2018-10-10 10_34_27.455159(1).jpg,keep,yes,lines,0.86,Straight light vertical line down centre to bottom edge (blind-test V01).,no,no,no
+line_2018-10-10 10_34_27.455159.jpg,keep,yes,lines,0.86,Straight light vertical line down centre to bottom edge (blind-test V01; duplicate copy).,no,yes,no
+line_2018-10-10 10_35_31.116461(1).jpg,keep,yes,lines,0.7,Short light line at top-right of swatch.,yes,no,no
+line_2018-10-10 10_35_31.116461.jpg,keep,yes,lines,0.7,Short light line at top-right of swatch (duplicate copy).,yes,yes,no
+line_2018-10-10 10_36_17.059749.jpg,keep,yes,lines,0.6,Faint vertical light line top centre.,yes,yes,no
+line_2018-10-10 10_36_50.672087.jpg,keep,yes,lines,0.8,Vertical light line in centre (two visible segments).,no,yes,no
+line_2018-10-10 10_37_38.107566.jpg,keep,yes,lines,0.84,Horizontal and vertical bright lines forming an L/cross.,no,yes,no
+line_2018-10-10 10_39_37.269838.jpg,keep,yes,lines,0.74,Faint straight horizontal and vertical line segments.,yes,yes,no
+line_2018-10-10 10_41_01.292096.jpg,keep,yes,lines,0.86,Bright straight vertical line at right side of swatch.,no,yes,no
+line_2018-10-10 10_42_42.485086.jpg,keep,yes,lines,0.5,Faint diagonal line visible at upper left.,yes,yes,no
+line_2018-10-10 10_43_34.004034.jpg,keep,yes,lines,0.55,Faint vertical light line near centre right.,yes,yes,no
+line_2018-10-10 10_44_19.105779.jpg,keep,yes,lines,0.55,Faint short vertical light line bottom centre.,yes,yes,no
+line_2018-10-10 10_44_57.141603.jpg,keep,yes,lines,0.66,Faint straight horizontal light line from left edge.,yes,yes,no
+line_2018-10-10 10_46_04.949712.jpg,keep,yes,lines,0.8,Straight horizontal light line at right middle.,no,yes,no
+line_2018-10-10 10_47_04.543499.jpg,quarantine,no,none,0.6,No straight line; uniform texture only.,yes,yes,no
+line_2018-10-10 10_47_44.866193.jpg,quarantine,no,none,0.6,No straight line; uniform texture only.,yes,yes,no
+line_2018-10-10 10_48_19.548676.jpg,keep,yes,lines,0.78,"Faint straight vertical light line, centre-right.",yes,yes,no
+line_2018-10-10 10_48_53.134328.jpg,keep,yes,lines,0.88,Bright vertical and horizontal light lines crossing.,no,yes,no
+line_2018-10-10 10_49_24.348542.jpg,keep,yes,lines,0.8,Straight light vertical line centre-right.,no,yes,no
+line_2018-10-10 10_49_58.731187.jpg,quarantine,no,none,0.65,No straight line; faint speckle only (same as blind-test V10 clean).,yes,yes,no
+line_2018-10-10 10_50_29.997929.jpg,keep,yes,lines,0.62,Faint straight vertical light lines at centre.,yes,yes,no
+line_2018-10-10 10_51_02.127462.jpg,keep,yes,lines,0.6,Short straight light line at top-left.,yes,yes,no
+line_2018-10-10 10_51_33.704789.jpg,keep,yes,lines,0.76,Straight light horizontal line near centre.,yes,yes,no
+line_2018-10-10 10_52_48.187857.jpg,keep,yes,lines,0.5,Very faint vertical line at centre.,yes,yes,no
+line_2018-10-10 10_53_39.007376.jpg,keep,yes,lines,0.84,Bright horizontal line segments at right (two) plus vertical top-right.,no,yes,no
+line_2018-10-10 11_02_01.266587.jpg,quarantine,no,none,0.7,Hook-shaped dark mark lies on the background outside the swatch; no line across fabric (same as blind-test V13).,yes,yes,no
+line_2018-10-10 11_02_32.854768.jpg,keep,yes,lines,0.52,Faint horizontal line in upper centre.,yes,yes,no
+line_2018-10-10 11_03_08.255934.jpg,unsure,unclear,unknown,0.3,Only a bright glare point and faint texture; no clear line.,yes,yes,no
+line_2018-10-10 11_03_42.058118.jpg,keep,yes,lines,0.52,Faint straight vertical line near centre.,yes,yes,no
+line_2018-10-10 11_04_27.945403.jpg,quarantine,no,none,0.6,No straight line; noisy weave texture.,yes,yes,no
+line_2018-10-10 11_05_40.691097.jpg,quarantine,no,none,0.7,Already quarantined; no line visible.,yes,no,yes
+line_2018-10-10 11_13_49.531314.jpg,quarantine,no,none,0.6,No straight line; noisy weave texture.,yes,yes,no
+line_2018-10-10 11_14_24.777900.jpg,quarantine,no,none,0.6,No straight line; weave texture only.,yes,yes,no
+line_2018-10-10 11_14_56.504430.jpg,quarantine,no,none,0.6,No straight line; weave texture only.,yes,yes,no
+line_2018-10-10 11_16_03.960483.jpg,quarantine,no,none,0.6,No straight line; weave texture only.,yes,yes,no
+line_2018-10-10 11_16_44.649188.jpg,keep,yes,lines,0.7,Short light vertical streak at lower right.,yes,yes,no
+line_2018-10-10 11_17_16.895198.jpg,quarantine,no,none,0.6,No straight line; uniform texture only.,yes,yes,no
+line_2018-10-10 11_17_57.997806.jpg,keep,yes,lines,0.72,Straight light vertical line from top edge.,yes,yes,no
+line_2018-10-10 11_19_04.854536.jpg,keep,yes,lines,0.55,Faint vertical light line at centre.,yes,yes,no
+line_2018-10-10 11_19_42.316567.jpg,keep,yes,lines,0.72,Two faint straight light vertical streaks near bottom centre (blind-test V19/V11).,yes,yes,no
+line_2018-10-10 11_20_26.757441.jpg,keep,yes,lines,0.66,Short straight light horizontal line upper-left.,yes,yes,no
+line_2018-10-10 11_21_18.422831.jpg,quarantine,no,none,0.6,No straight line; uniform texture only.,yes,yes,no
+line_2018-10-10 11_22_33.684299.jpg,keep,yes,lines,0.62,Faint straight vertical light line top centre.,yes,yes,no
+line_2018-10-10 11_23_23.504021.jpg,keep,yes,lines,0.74,Straight light vertical line from top edge.,yes,yes,no
+line_2018-10-10 11_25_02.843887.jpg,keep,yes,lines,0.62,Faint straight vertical light line bottom centre.,yes,yes,no
+line_2018-10-10 11_25_38.934816.jpg,keep,yes,lines,0.8,Vertical light line top-to-bottom (dashed).,no,yes,no
+line_2018-10-10 11_26_24.165565.jpg,keep,yes,lines,0.86,Straight light vertical line from top edge.,no,yes,no
+line_2018-10-10 11_26_57.077130.jpg,keep,yes,lines,0.84,Straight light vertical line from top edge.,no,yes,no
+line_2018-10-10 11_27_32.737113.jpg,keep,yes,lines,0.86,Straight diagonal light line across upper half.,no,yes,no
+line_2018-10-10 11_28_03.415124.jpg,keep,yes,lines,0.88,Straight light vertical line lower centre and dark horizontal line left (blind-test V16).,no,yes,no
+line_2018-10-10 11_28_45.435211.jpg,keep,yes,lines,0.84,Straight light vertical line from top centre; short horizontal line at right.,no,yes,no
+line_2018-10-10 11_29_32.499997.jpg,quarantine,no,none,0.6,No straight line; noisy weave texture.,yes,yes,no
+line_2018-10-10 11_30_05.524376.jpg,keep,yes,lines,0.84,Straight vertical light line and horizontal line at left.,no,yes,no
+line_2018-10-10 11_30_35.226490.jpg,keep,yes,lines,0.85,Bright cross: vertical line from top edge plus horizontal line right.,no,yes,no
+line_2018-10-10 11_31_07.614478.jpg,keep,yes,lines,0.88,Bright straight vertical line along right side.,no,yes,no
+line_2018-10-10 11_31_37.875841.jpg,keep,yes,lines,0.8,Straight light vertical line bottom centre.,no,yes,no
+line_2018-10-10 11_32_18.094130.jpg,keep,yes,lines,0.8,Two straight light vertical lines from top centre.,no,yes,no
+line_2018-10-10 11_32_50.855424.jpg,keep,yes,lines,0.76,Short vertical light line bottom-left.,yes,yes,no
+line_2018-10-10 11_33_24.870545.jpg,keep,yes,lines,0.74,Straight light vertical line centre top to middle.,yes,yes,no
+line_2018-10-10 11_34_02.256223.jpg,keep,yes,lines,0.78,Straight light vertical line centre-bottom.,yes,yes,no
+line_2018-10-10 11_34_38.955603.jpg,keep,yes,lines,0.76,Short straight horizontal light line at right.,yes,yes,no
+line_2018-10-10 11_35_33.467090.jpg,keep,yes,lines,0.82,Straight light horizontal line right-middle.,no,yes,no
+line_2018-10-10 11_36_11.154255.jpg,keep,yes,lines,0.78,Straight light vertical line bottom centre.,yes,yes,no
+line_2018-10-10 11_36_44.580062.jpg,keep,yes,lines,0.88,Bright straight vertical line full height.,no,yes,no
+line_2018-10-10 11_37_15.208721.jpg,keep,yes,lines,0.84,Straight horizontal light line right-middle.,no,yes,no
+line_2018-10-10 11_37_48.836837.jpg,keep,yes,lines,0.86,Straight light horizontal line across lower swatch.,no,yes,no
+line_2018-10-10 11_38_22.615969.jpg,keep,yes,lines,0.82,Straight light vertical line centre plus diagonal light line.,no,yes,no
+line_2018-10-10 11_38_55.146448.jpg,keep,yes,lines,0.62,Short straight light vertical line at centre.,yes,yes,no
+line_2018-10-10 11_40_13.411250.jpg,keep,yes,lines,0.62,Short straight light vertical line top-left.,yes,yes,no
+line_2018-10-10 11_41_14.456214.jpg,quarantine,no,none,0.7,"No straight line; clean swatch (same as blind-test V17, quarantined clean).",yes,no,yes
+line_2018-10-10 11_41_47.766418.jpg,quarantine,no,none,0.7,"No straight line; clean swatch (same as blind-test V07, core clean).",yes,yes,no
+line_2018-10-10 11_42_30.795720.jpg,keep,yes,lines,0.66,Faint straight horizontal line across middle.,yes,yes,no
+line_2018-10-10 11_43_35.996543.jpg,keep,yes,lines,0.52,Faint horizontal line across middle (plus small dark smudge).,yes,yes,no
+line_2018-10-10 11_44_09.553073.jpg,keep,yes,lines,0.5,Bright glare point with short straight horizontal and vertical line segments.,yes,yes,no
+line_2018-10-10 11_44_44.645529.jpg,quarantine,no,none,0.6,No straight line; uniform weave texture.,yes,yes,no
+line_2018-10-10 11_45_22.844795.jpg,keep,yes,lines,0.68,Short straight vertical light line centre plus short horizontal left.,yes,yes,no
+line_2018-10-10 11_46_00.734633.jpg,keep,yes,lines,0.68,Short straight diagonal light line lower left.,yes,yes,no
+line_2018-10-10 11_46_40.067762.jpg,keep,yes,lines,0.88,Two straight light vertical lines bottom centre.,no,yes,no
+line_2018-10-10 11_47_11.774737.jpg,keep,yes,lines,0.78,Straight light vertical line from top centre.,yes,yes,no
+line_2018-10-10 11_47_45.349139.jpg,keep,yes,lines,0.76,Short straight horizontal line right.,yes,yes,no
+line_2018-10-10 11_48_43.516815.jpg,keep,yes,lines,0.8,Straight horizontal light line right plus diagonal fold line.,no,yes,no
+line_2018-10-10 11_49_20.657025.jpg,keep,yes,lines,0.74,Short straight horizontal light line at left.,yes,yes,no
+line_2018-10-10 11_49_53.034414.jpg,keep,yes,lines,0.88,Two bright straight vertical lines full height.,no,yes,no
+line_2018-10-10 11_50_24.535278.jpg,keep,yes,lines,0.82,Straight horizontal light line across middle-left.,no,yes,no
+line_2018-10-10 11_50_58.950836.jpg,keep,yes,lines,0.8,Horizontal light lines top-left/bottom-left plus vertical top centre.,no,yes,no
+line_2018-10-10 11_51_34.960855.jpg,keep,yes,lines,0.62,Faint straight vertical line top centre and bottom.,yes,yes,no
+line_2018-10-10 11_52_04.438901.jpg,keep,yes,lines,0.78,Short horizontal light line left-middle.,yes,yes,no
+line_2018-10-10 11_52_42.475468.jpg,keep,yes,lines,0.86,Bright straight vertical line full height.,no,yes,no
+line_2018-10-10 11_53_15.280382.jpg,keep,yes,lines,0.76,Faint straight vertical line centre right.,yes,yes,no
+line_2018-10-10 11_53_54.497121.jpg,keep,yes,lines,0.82,Straight light vertical line centre-bottom.,no,yes,no
+line_2018-10-10 11_54_28.780745.jpg,keep,yes,lines,0.82,Two horizontal light streaks from left edge (blind-test V12).,no,yes,no
+line_2018-10-10 11_55_13.374661.jpg,keep,yes,lines,0.86,Multiple straight vertical light lines down centre.,no,yes,no
+line_2018-10-10 11_56_23.189532.jpg,keep,yes,lines,0.7,Faint straight vertical line centre top.,yes,yes,no
+line_2018-10-10 11_57_13.376014.jpg,keep,yes,lines,0.88,Two bright straight vertical lines down centre.,no,yes,no
+line_2018-10-10 11_57_43.558575.jpg,quarantine,no,none,0.6,No straight line; dark thread at bottom edge only.,yes,yes,no
+line_2018-10-10 11_58_18.517349.jpg,keep,yes,lines,0.55,Faint straight horizontal line left-centre.,yes,yes,no
+line_2018-10-10 11_58_54.758485.jpg,quarantine,no,none,0.7,Already quarantined; no line visible.,yes,no,yes
+line_2018-10-10 11_59_28.889241.jpg,keep,yes,lines,0.58,Straight fold/crease lines across the swatch (wrinkle).,yes,yes,no
+line_2018-10-10 12_00_20.159915.jpg,quarantine,no,none,0.6,No straight line; uniform texture only.,yes,yes,no
+line_2018-10-10 12_03_44.610053.jpg,quarantine,no,none,0.6,No straight line; small bright spot only.,yes,yes,no
+line_2018-10-10 12_04_14.616832.jpg,keep,yes,lines,0.66,Faint straight vertical light line centre-right.,yes,yes,no
+line_2018-10-10 12_04_47.643010.jpg,unsure,unclear,unknown,0.3,No clear line; faint noise texture only.,yes,yes,no
+line_2018-10-10 12_05_29.974625.jpg,keep,yes,lines,0.72,Faint straight light vertical line from bottom edge at centre (blind-test V05).,yes,yes,no
+line_2018-10-10 12_06_10.550192.jpg,quarantine,no,none,0.6,No straight line; noisy weave texture.,yes,yes,no
+line_2018-10-10 12_06_43.855571.jpg,keep,yes,lines,0.9,Bright vertical light line from top edge plus dark diagonal crease (blind-test V06).,no,yes,no
+line_2018-10-10 12_07_14.907786.jpg,keep,yes,lines,0.8,Two straight vertical light lines top centre; diagonal line.,no,yes,no
+line_2018-10-10 12_07_51.280658.jpg,keep,yes,lines,0.8,Straight horizontal light line top left; faint vertical line.,no,yes,no

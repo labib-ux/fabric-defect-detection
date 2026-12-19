@@ -1,0 +1,23 @@
+image_id,source_path,expected_verdict,expected_type,group
+T01,horizontal/5_processed (3).jpg,defect,horizontal,other
+T02,lines/line_2018-09-19 15_19_10.492631.jpg,defect,lines,lines
+T03,lines/line_2018-10-10 11_05_40.691097.jpg,defect-free,none,quarantined_known_clean
+T04,hole/4.jpg,defect,hole,other
+T05,lines/20180531_140759.jpg,defect,lines,lines
+T06,lines/line_2018-09-19 15_21_00.956529.jpg,defect,lines,lines
+T07,defect free/06a54fa4471262390952538623.jpg,defect-free,none,clean
+T08,defect free/52e8889fa863bba90909121532.jpg,defect-free,none,clean
+T09,defect free/0cb9507a93fb73121232266452.jpg,defect-free,none,clean
+T10,Vertical/9.jpg,defect,vertical,other
+T11,lines/20180531_140329.jpg,defect,lines,lines
+T12,lines/20180531_140300.jpg,defect,lines,duplicate_of_lines
+T13,defect free/8086cc035ec68dbf0934210451.jpg,defect-free,none,duplicate_of_clean
+T14,lines/line_2018-10-10 11_58_54.758485.jpg,defect-free,none,quarantined_known_clean
+T15,defect free/c4c6deb111f8ac7a0833527131.jpg,defect-free,none,clean
+T16,hole/line_2018-10-11 12_40_36.005306.jpg,defect-free,none,quarantined_known_clean
+T17,lines/20180531_140818.jpg,defect,lines,lines
+T18,defect free/57.jpg,defect-free,none,clean
+T19,defect free/8086cc035ec68dbf0934210451.jpg,defect-free,none,clean
+T20,hole/line_2018-10-11 12_44_47.507978.jpg,defect-free,none,quarantined_known_clean
+T21,lines/20180531_140300.jpg,defect,lines,lines
+T22,stain/304.jpg,defect,stain,other

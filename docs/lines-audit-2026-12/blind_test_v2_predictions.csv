@@ -1,0 +1,21 @@
+image_id,verdict,defect_type_guess,confidence,reason
+V01,defect,line,0.88,Straight light vertical line down the centre of the swatch to the bottom edge; clear at full res.
+V02,unsure,unknown,0.3,"Severely thresholded 640x360 grayscale; bright cross-like streaks, but fabric context unreadable; cannot tell line from artifact."
+V03,defect-free,none,0.7,Dark twill weave only; no continuous straight line found at full res or in local-contrast views.
+V04,defect-free,none,0.7,"Uniform swatch; no straight light or dark line seen, only noise/lighting gradient."
+V05,defect,line,0.62,"Faint but straight light vertical streak from the bottom edge upward at centre; crease-like, counts as a line."
+V06,defect,line,0.9,Bright vertical light line from the top edge; diagonal dark crease line also present.
+V07,defect-free,none,0.7,No line; only smooth lighting gradient.
+V08,unsure,unknown,0.3,"Severely thresholded 640x360 grayscale; small white vertical fragment, not readable as fabric; unsure."
+V09,defect-free,none,0.68,Uniform fine dark twill weave; no straight line after local-contrast inspection.
+V10,defect-free,none,0.65,No continuous line; only faint noise spots and lighting gradient.
+V11,defect,line,0.6,Two faint straight light vertical streaks near bottom centre; crease-like lines.
+V12,defect,line,0.82,Two straight light horizontal streaks from the left swatch edge running across part of the fabric.
+V13,defect-free,none,0.75,Dark hook-shaped mark is on the background outside the swatch; no line across the fabric.
+V14,defect-free,none,0.62,Satin weave; a few curved loose threads/lint but no straight continuous line; weave is not a defect.
+V15,defect-free,none,0.55,"Blurry green fabric crop; no line visible after contrast enhancement, lighting variation only."
+V16,defect,line,0.88,Clear straight light vertical line in lower centre and dark horizontal line at left; line defect.
+V17,defect-free,none,0.7,No line seen in original or amplified local-contrast views.
+V18,defect-free,none,0.7,Dark twill weave only; no continuous straight line.
+V19,defect,line,0.6,Duplicate of V11: faint straight light vertical streaks near bottom centre.
+V20,defect-free,none,0.7,"Duplicate of V18: dark twill weave only, no line."

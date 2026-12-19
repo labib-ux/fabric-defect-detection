@@ -1,0 +1,23 @@
+image_id,verdict,defect_type_guess,confidence,reason
+T01,unsure,unsure,0.3,"No fabric texture visible: nearly black frame with a white dashed horizontal line and scattered dots, appears to be a mask rather than a fabric photo."
+T02,defect-free,none,0.8,"Plain navy swatch; the faint soft horizontal line across the middle is a fold crease, no defect visible."
+T03,defect-free,none,0.65,"Plain yellow swatch; only a barely perceptible short vertical shading/crease, no clear line defect."
+T04,defect-free,none,0.62,"Plain blue fabric; only a tiny faint pale smudge and a small dark speck, no clear defect."
+T05,defect-free,none,0.68,"Out-of-focus blue close-up; bright vertical band, dark crease and thin wavy highlight look like folds/lighting plus flash glare, no clear line defect."
+T06,defect-free,none,0.8,"Plain yellow swatch; horizontal and vertical soft lines are fold creases and the left diagonal mark lies on the background, no defect."
+T07,defect-free,none,0.72,"Dark grey twill weave only; faint vertical streaks are natural weave/yarn texture, no visible defect."
+T08,defect-free,none,0.72,"Dark grey twill weave only; slight vertical colour streaks are natural texture, no visible defect."
+T09,defect-free,none,0.75,"Dark grey twill weave only; no line, hole or stain visible."
+T10,defect,vertical,0.88,Distinct thin brighter vertical line runs down the green fabric from about mid-height to the bottom edge.
+T11,defect,horizontal,0.88,"Clear thin lighter horizontal line with broken bright/dark segments crosses the blue fabric, plus a fainter vertical light line."
+T12,defect,horizontal,0.88,Clear thin horizontal white line crosses the blue twill fabric; a fainter vertical light line is also visible.
+T13,defect-free,none,0.8,"Dark grey twill weave only; slight lighting gradient, no visible defect."
+T14,defect-free,none,0.78,"Plain red swatch; only faint fold creases, no defect visible."
+T15,defect-free,none,0.72,"Dark grey twill with frayed left cut edge (normal); faint lighting variation near the edge, no defect on the fabric."
+T16,defect-free,none,0.62,"Red swatch; dark horizontal band is a fold shadow at the top edge and there is one tiny faint speck, no clear defect."
+T17,defect-free,none,0.68,"Blue close-up; bright vertical band with dark crease shadow and wavy highlight are folds/glare with an overexposed hotspot, no clear line defect."
+T18,defect-free,none,0.82,"White woven fabric; diagonal darkening at top is a cast shadow, no hole, stain or line."
+T19,defect-free,none,0.8,"Dark grey twill weave only; slight lighting gradient, no visible defect."
+T20,defect-free,none,0.68,"Plain green swatch; only a tiny faint dark speck, no visible line, hole or stain."
+T21,defect,horizontal,0.88,Clear thin horizontal white line crosses the blue twill fabric; a fainter vertical light line is also visible.
+T22,defect,stain,0.9,Multiple dark irregular blotches/stains scattered across the white woven fabric.

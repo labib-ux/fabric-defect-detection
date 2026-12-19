@@ -1,0 +1,115 @@
+{
+  "seed": 20261219,
+  "rng": "single random.Random(seed) for line sample -> clean sample -> other-class choices -> duplicate choices -> final shuffle",
+  "dataset_root": "/Users/nafizimtiazlabib/Downloads/Fabric Defects Dataset",
+  "pool": {
+    "definition": "union of split.json train and test lists, then exclusions",
+    "split_train": 2081,
+    "split_test": 468,
+    "split_union": 2549,
+    "v1_unique_sources_excluded": 20,
+    "quarantine_paths_excluded": 12,
+    "defect_free_pool": 1499,
+    "hole_pool": 269,
+    "stain_pool": 397,
+    "horizontal_pool": 135,
+    "Vertical_pool": 96
+  },
+  "human_labels": {
+    "line": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C23",
+      "C24"
+    ],
+    "clean": [
+      "C06",
+      "C11",
+      "C21"
+    ],
+    "unsure": [
+      "C07",
+      "C16",
+      "C22"
+    ],
+    "note": "confirmed by Nafiz 2026-12-19"
+  },
+  "selection": {
+    "line_candidates": [
+      "C15",
+      "C23",
+      "C14",
+      "C12",
+      "C03",
+      "C20"
+    ],
+    "fixed_clean_candidates": [
+      "C06",
+      "C11",
+      "C21"
+    ],
+    "sampled_defect_free": [
+      "defect free/d665ffcbe1e618091341321641.jpg",
+      "defect free/378c9f780acfec2c0812176371.jpg",
+      "defect free/3f62fc9be7da122c1359241544.jpg"
+    ],
+    "other_defect_by_prefix": {
+      "hole": "hole/8.jpg",
+      "stain": "stain/319.jpg",
+      "horizontal": "horizontal/19_processed (3).jpg",
+      "Vertical": "Vertical/23_processed (1).jpg"
+    },
+    "quarantined_clean": [
+      "lines/line_2018-10-10 11_41_14.456214.jpg",
+      "hole/line_2018-10-11 12_38_10.814979.jpg"
+    ],
+    "duplicate_of_line_image_id": "V19",
+    "duplicate_of_clean_image_id": "V18"
+  },
+  "group_counts": {
+    "core_clean": 6,
+    "core_line": 6,
+    "duplicate_of_V18": 1,
+    "duplicate_of_V19": 1,
+    "other_defect": 4,
+    "quarantined_clean": 2
+  },
+  "upload_files": [
+    "V01.jpg",
+    "V02.jpg",
+    "V03.jpg",
+    "V04.jpg",
+    "V05.jpg",
+    "V06.jpg",
+    "V07.jpg",
+    "V08.jpg",
+    "V09.jpg",
+    "V10.jpg",
+    "V11.jpg",
+    "V12.jpg",
+    "V13.jpg",
+    "V14.jpg",
+    "V15.jpg",
+    "V16.jpg",
+    "V17.jpg",
+    "V18.jpg",
+    "V19.jpg",
+    "V20.jpg"
+  ],
+  "answer_key_sha256": "04e9f93b3bf4b75c2a6cddd7cc70835fe8c7598907dbd06f97395d3e413156cb",
+  "human_labels_sha256": "2022849834b870373e1f0da25396f99365960c975a07dd9c3af8cb51f560997e"
+}
