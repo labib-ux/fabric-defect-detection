@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "date": "2026-09-18",
+  "version": 2,
+  "date": "2026-12-19",
   "reviewer": "team visual review (Raspberry Pi rig swatch comparison)",
   "policy": "listed files are excluded from train AND test until relabeled",
   "entries": [
@@ -63,6 +63,191 @@
       "path": "hole/line_2018-10-11 12_43_50.021650.jpg",
       "verdict": "suspect_batch",
       "reason": "same mislabeled Oct-11 rig batch (line_ script prefix inside hole/); quarantined pending row review"
+    },
+    {
+      "path": "lines/line_2018-10-10 09_37_25.363732.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 09_38_32.561990.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 09_40_28.709467.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 09_41_10.085189.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_01_12.675905.jpg",
+      "verdict": "unsure",
+      "reason": "lines_audit_2026_12_unsure"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_19_23.278896.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_19_55.857697.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_21_43.370208.jpg",
+      "verdict": "unsure",
+      "reason": "lines_audit_2026_12_unsure"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_24_49.817575.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_25_49.630467.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_29_47.995625(1).jpg",
+      "verdict": "unsure",
+      "reason": "lines_audit_2026_12_unsure"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_29_47.995625.jpg",
+      "verdict": "unsure",
+      "reason": "lines_audit_2026_12_unsure"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_47_04.543499.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_47_44.866193.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_49_58.731187.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_51_02.127462.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 10_52_48.187857.jpg",
+      "verdict": "unsure",
+      "reason": "lines_audit_2026_12_unsure"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_02_01.266587.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_03_08.255934.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_04_27.945403.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_13_49.531314.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_14_24.777900.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_14_56.504430.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_16_03.960483.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_16_44.649188.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_17_16.895198.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_19_04.854536.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_21_18.422831.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_29_32.499997.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_38_55.146448.jpg",
+      "verdict": "unsure",
+      "reason": "lines_audit_2026_12_unsure"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_41_47.766418.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_44_44.645529.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 11_57_43.558575.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 12_00_20.159915.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 12_03_44.610053.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 12_04_47.643010.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
+    },
+    {
+      "path": "lines/line_2018-10-10 12_06_10.550192.jpg",
+      "verdict": "quarantine",
+      "reason": "lines_audit_2026_12_quarantine"
     }
   ]
 }
