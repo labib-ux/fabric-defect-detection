@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Vertical', 'hole', 'horizontal', 'lines', 'stain']
+
+roboflow:
+  workspace: defecttodelivery-262034-workspace
+  project: fabric-defect-seg
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/defecttodelivery-262034-workspace/fabric-defect-seg/1
