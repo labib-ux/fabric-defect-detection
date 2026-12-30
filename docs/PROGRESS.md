@@ -109,3 +109,31 @@ train — Ds is the number the lead-time model consumes.
    lines 2-test-images re-split/CV question.
 5. Re-run yolo11n-seg vs yolo26n-seg on the larger annotated set, same
    split, with Ds + latency, before deciding the Detector v2 model.
+
+## 6. Batch 2 annotation — in progress (2026-12-29/30)
+
+- **Selection PASS (2026-12-29):** 200 train images, 40 per class
+  (Vertical/hole/horizontal/lines/stain), seed 20261229, train-split only,
+  zero overlap with pilot sources and zero test-split images. Originals and
+  manifests untouched. Plan: `docs/batch2-annotation-plan-2026-12-28.md`.
+- **Upload + auto-label (2026-12-29):** batch `batch2-200` uploaded to
+  Roboflow `fabric-defect-seg` (200/200, 0 duplicates/errors) and
+  auto-labeled with Gemini+SAM3 masks: 200/200 annotated, 294 masks,
+  63/200 images carrying a wrong-class mask (filename prefix remains the
+  true class), 2 zero-mask stain images (`stain__41`, `stain__273`).
+  Nothing approved; per-image baseline snapshot saved for diffing.
+- **Team review:** by class-prefix block (Zahin Vertical, Riya hole,
+  Niloy horizontal, Amin lines, Murad stain), mark/save only, never
+  approve; deadline Dec 31 22:00. Human final-check gate is back on:
+  Nafiz final check Jan 1, supervisor progress Jan 2.
+- **Amin (lines) early check:** renamed 23/40 images, wrong-class 23 → 0.
+  Visual overlay audit of all 40: **29 correct / 11 fix-needed /
+  0 unsure** — failures are mask geometry (whole-fabric masks, partial
+  coverage, missing cross arm), which class counts alone hid. Fix list
+  prepared for Amin; fixes pending.
+- **Notebook v2 ready:** `notebooks/fydp2_smoke_train_v2_ds_latency.ipynb`
+  adds Ds area-fraction error (mask-Ds vs bbox-Ds, MAE/RMSE/bias per class)
+  and inference latency (mean/median/p95 ms, FPS) to the identical-settings
+  yolo11n-seg vs yolo26n-seg comparison, with packaging checks so result
+  files cannot go missing silently. Ds math unit-tested on synthetic cases;
+  training itself runs on Colab.
