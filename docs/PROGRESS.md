@@ -137,3 +137,5 @@ train — Ds is the number the lead-time model consumes.
   yolo11n-seg vs yolo26n-seg comparison, with packaging checks so result
   files cannot go missing silently. Ds math unit-tested on synthetic cases;
   training itself runs on Colab.
+
+- 2026-12-30: report draft updated with pilot annotation + smoke-train results and pushed as docs/report-draft.md.
